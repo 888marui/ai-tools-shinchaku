@@ -1,5 +1,6 @@
 {
   "meta": {
+    "articles/ai-school-erabikata/": "AIスクールは独学で足りるケースも多いです。月額制と講座・コース制の違い、費用の総額の見方、給付金の対象可否を、月額制のDMM 生成AI CAMP 学び放題と講座制のインターネット・アカデミーを例に、公式情報で整理します。",
     "news/muse-spark-open-2026-10/": "Metaは10月15日、大型言語モデル「Muse Spark Open」の重みを公開。パラメータは全体8,160億・1トークンあたり420億で、マルチモーダルに対応。公式発表の要点を日本語でまとめました。",
     "news/nvidia-nemotron-3-5-2026-10/": "NVIDIAは10月14日、オープンモデル「Nemotron 3.5 Super」「Nemotron 3.5 Lightning」を発表。Superは全体1,200億パラメータ（動くのは120億）で文章・画像・動画を扱えます。",
     "articles/gemini-muryou-dekirukoto/": "Geminiは無料でも画像生成・編集、Deep Research、Gemini Live、Canvas、Gemを使えます。5時間ごとにリセットされる上限と、AI Plus・Pro・Ultraとの違いを公式情報で確認。",

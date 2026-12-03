@@ -392,7 +392,7 @@ const prNote=(af.length||am.length||/rel="sponsored/.test(h))?'<p class="prnote"
 const byline=`<p class="byline">運営者：<a href="../../about/">ラク先生</a>／最終確認日 ${a.updated||a.date||'2026-10-16'}</p>`;
 const howto=howBox(a,h),terms=termBox(a);
 // 最初の画面でCTAに届くよう、調べ方・用語より前に提携CTAを置く
-h=h.replace('</h1>',`</h1>${prNote}${byline}${topBox}${howto}${terms}`);
+h=h.replace('</h1>',`</h1>${prNote}${byline}${topBox}${howto}${x.termsEnd?'':terms}`);
 if(x.lead){const ins=`<div class="box"><b>結論：</b>${esc(x.lead)}</div>`;const i=h.indexOf(byline);if(i>=0){const j=i+byline.length;h=h.slice(0,j)+ins+h.slice(j);}}
 else{const i=h.indexOf('<p><b>結論：</b>');if(i>=0&&i<4000){const j=h.indexOf('</p>',i);h=h.slice(0,i)+'<div class="box">'+h.slice(i+3,j)+'</div>'+h.slice(j+4)}}
 if(ctaBox){const t1=h.indexOf('</table>');if(t1>0)h=h.slice(0,t1+8)+ctaBox+h.slice(t1+8);else if(topBox!==ctaBox)h=h.replace(topBox,ctaBox);}
@@ -403,6 +403,7 @@ h=h.replace(/<p class="muted">PR：[^<]*<\/p>/g,'');
 const endVerdict=(endBox&&x.recommend&&x.recommend.length&&!/<h2>(まとめ|結論)/.test(h))?`<h2>${x.recommend.length>=2?'まとめ：結局どれを選ぶ？':'まとめ：向いている人'}</h2><p>この記事の結論を、向いている人ごとにまとめます。</p><ul>${x.recommend.map(([n,w])=>`<li><b>${esc(n)}</b>：${esc(w)}</li>`).join('')}</ul>`:'';
 if(endBox){const t2=h.lastIndexOf('</table>');const m=/<h2>(関連|この記事の更新履歴|出典)/g;m.lastIndex=Math.max(t2,0);const r=m.exec(h);h=r?h.slice(0,r.index)+endVerdict+endBox+h.slice(r.index):h+endVerdict+endBox;}
 if(x.faq)h+=`<h2>よくある質問</h2>${x.faq.map(([q,an])=>`<h3>Q. ${esc(q)}</h3><p>A. ${esc(an)}</p>`).join('')}`;
+if(x.termsEnd&&terms){const si=h.indexOf('<h2>出典');if(si>=0)h=h.slice(0,si)+terms+h.slice(si);else h+=terms;}
 return h+sticky;};
 
 const faqLD=a=>{const x=AIO[a.slug];return x&&x.faq?[{'@context':'https://schema.org','@type':'FAQPage',mainEntity:x.faq.map(([q,an])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:an}}))}]:[];};
