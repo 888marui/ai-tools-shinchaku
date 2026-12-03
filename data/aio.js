@@ -1,4 +1,35 @@
 module.exports = {
+  "claude-google-workspace-plan": {
+    "lead": "Claude for Google Workspace（ベータ）は、Pro・Max・Ultra・Team・Enterpriseの有料プランで使え、無料プランでは使えません。個人ならPro（月払い20ドル、米ドル・税別）がいちばん安い選択肢です（2026年12月3日に公式料金ページとヘルプで確認）。",
+    "recommend": [
+      [
+        "Claude Pro",
+        "Googleドキュメントやスプレッドシートで、個人でClaudeを試したい人"
+      ],
+      [
+        "Claude Max・Ultra",
+        "Claudeを長時間・多く使う人"
+      ],
+      [
+        "Claude Team・Enterprise",
+        "会社のGoogle Workspaceで、管理者がまとめて導入したい組織"
+      ]
+    ],
+    "faq": [
+      [
+        "Claude for Google Workspaceは無料で使えますか？",
+        "使えません。公式料金ページの比較表では、無料プラン（Free）は対象外で、Pro・Max・Ultra・Team・Enterpriseで使えるベータ版です（2026年12月3日に確認）。"
+      ],
+      [
+        "どのGoogleアプリで使えますか？",
+        "Googleドキュメント・スプレッドシート・スライドの3つです。1回のインストールで3つすべてに追加されます。Word・Excel・PowerPointのファイルは、Googleの形式に変換してから使います。"
+      ],
+      [
+        "インストールボタンが押せないときは？",
+        "会社や学校のGoogle Workspaceで、管理者がMarketplaceアプリを制限している可能性があります。管理者が許可するか、管理者がインストールする必要があります。Claudeのプランでは決まりません。"
+      ]
+    ]
+  },
   "ai-school-erabikata": {
     "lead": "AIツールの使い方を覚えたいだけなら、無料版の範囲と公式の案内で独学できることが多いです。スクールが効くのは、仕事の課題に合わせて学ぶ順番を決めてほしいとき、講師に直接聞きながら短期間で区切りを付けたいとき、給付金の対象コースで体系的に学びたいときです。この記事では選び方の軸を整理し、月額制の例としてDMM 生成AI CAMP 学び放題、講座・コース制の例としてインターネット・アカデミーを取り上げます。",
     "termsEnd": true
