@@ -392,3 +392,5 @@ Search Console（2026-10-30〜11-26）で、同じ「評判」クエリが複数
 2026-12-02：`/articles/deepl-kaiyaku-dekinai/` に「よくある質問」3問と FAQPage を追加し、説明文の冒頭を解約し忘れて請求されたときの返金の答えにした（titleは不変）。根拠は GSC 2026-11-16〜11-29 の表示9・平均8.7位・クリック0、28日の「deepl 解約 忘れ」表示3・6.3位（取得日2026-12-02）。
 
 2026-12-04：`/articles/deepl-muryou-seigen/` の説明文を直した。build が AIO の lead の1文目を desc の前に足すため「DeepL翻訳の無料版は…」が2回続き、120字で「…」切れになっていた。desc を lead の1文目から始まる119字にして重複と切れをなくした（titleは不変）。数字は本文・lead にある公式確認済みの値のみ（無料版 月50,000文字・ファイル月1件5MBまで、Individual 月300,000文字・ファイル月3件、確認日2026-11-28）。根拠は GSC 2026-11-04〜12-01 の表示14・平均5.5位・クリック0（取得日2026-12-04）。同じ重複は perplexity-muryou-jougen・chatgpt-muryou-dekirukoto・claude-google-workspace-plan・gijiroku-ai-jidouka・suno-muryou-shouyou にもある（今回は触っていない）。
+
+2026-12-04：`/tools/japan-ai-browser-assistant/` の title・説明文を直した。title：`JAPAN AIブラウザの使い方｜要約・操作の代行` → `JAPAN AIブラウザアシスタント｜要約・操作代行`（製品の正式名を先頭へ）。説明文は冒頭に製品の正体（Chrome・Edgeのサイドパネル拡張機能）を置く118字に書き直した。根拠は GSC で平均6位・表示69・クリック0（2026-12-03取得、Grok共有分）。条件・数字は tools.json の確認済み事実のみで、本文は変えていない。
