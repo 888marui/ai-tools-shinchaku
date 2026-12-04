@@ -390,3 +390,5 @@ Search Console（2026-10-30〜11-26）で、同じ「評判」クエリが複数
 - 説明文に「無料枠は週2件（2026年11月18日に公式ブログで確認）」「日本語対応は公式ブログに記載なし」を入れた。数字はページ本文の既存の確認済み事実のみ。14日後に同条件で比べる。
 
 2026-12-02：`/articles/deepl-kaiyaku-dekinai/` に「よくある質問」3問と FAQPage を追加し、説明文の冒頭を解約し忘れて請求されたときの返金の答えにした（titleは不変）。根拠は GSC 2026-11-16〜11-29 の表示9・平均8.7位・クリック0、28日の「deepl 解約 忘れ」表示3・6.3位（取得日2026-12-02）。
+
+2026-12-04：`/articles/deepl-muryou-seigen/` の説明文を直した。build が AIO の lead の1文目を desc の前に足すため「DeepL翻訳の無料版は…」が2回続き、120字で「…」切れになっていた。desc を lead の1文目から始まる119字にして重複と切れをなくした（titleは不変）。数字は本文・lead にある公式確認済みの値のみ（無料版 月50,000文字・ファイル月1件5MBまで、Individual 月300,000文字・ファイル月3件、確認日2026-11-28）。根拠は GSC 2026-11-04〜12-01 の表示14・平均5.5位・クリック0（取得日2026-12-04）。同じ重複は perplexity-muryou-jougen・chatgpt-muryou-dekirukoto・claude-google-workspace-plan・gijiroku-ai-jidouka・suno-muryou-shouyou にもある（今回は触っていない）。
