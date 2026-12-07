@@ -35,7 +35,7 @@
     "tools/japan-ai-browser-assistant/": "JAPAN AIのAIエージェントをChrome・Edgeのサイドパネルで使える拡張機能（2026年10月16日提供開始）。ページやPDFの要約、返信の下書き、入力やクリックの代行に対応。",
     "tools/tinyfish-search-fetch/": "AIエージェント向けのWeb検索API（Search）とページ読み取りAPI（Fetch）。広告やメニューを除いた本文をMarkdown・HTML・JSONで返し、MCPやSDK、CLIから使えます。",
     "tools/treg-free-webaccess/": "オープンソース「treg」のWeb検索・ページ読み取りの仕組み。まず無料のTinyFishで試し、失敗時は次の提供元へ自動で切り替え。どこが答え、いくらかかったかも返します。",
-    "articles/doraverse-tsukaikata-ryoukin/": "Doraverseの料金（Starter・Pro・Business）を、2025年12月の発表時と現在の公式料金ページで整理。14日間の無料トライアル、クレジットの仕組み、評判を調べるときの公式情報、使い方を公式情報だけでまとめました。",
+    "articles/doraverse-tsukaikata-ryoukin/": "Doraverseの料金（Free・Business）を、2025年12月の発表時と現在の公式料金ページで整理。7日間の無料トライアル、クレジットの仕組み、評判を調べるときの公式情報、使い方を公式情報だけでまとめました。",
     "articles/lolipop-ai-homepage-ryoukin/": "ロリポップ！AIホームページの料金を契約期間（1・12・24・36ヵ月）ごとに表で整理。10日間の無料お試し、独自ドメイン1年無料の条件、途中解約の扱い、作り方の流れを公式サイトの情報だけでまとめました。",
     "articles/value-ai-writer-ryoukin-hyouban/": "Value AI Writerの評判は公式サイトの料金と機能だけで整理しています（体験談なし）。良い点・気になる点。フリーは月1記事、有料は840円/月（税込）から（2026年10月21日確認）。",
     "articles/gemini-chatgpt-muryou-chigai/": "ChatGPT（OpenAI）とGemini（Google）の違いを公式のプラン・料金ページで比較。無料版の上限の決め方、扱える量、画像生成、Google連携、有料プランの差を表にし、用途別の選び方もまとめました（2026年11月5日確認）。",
