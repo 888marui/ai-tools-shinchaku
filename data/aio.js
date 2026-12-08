@@ -626,7 +626,7 @@ module.exports = {
     "faq": [
       [
         "無料で使えるAIライティングツールはありますか？",
-        "Value AI Writerにはフリープラン（月1記事）、Notion AIにはFreeプラン、DeepL Writeには無料版があります。Doraverseは14日間の無料トライアル（クレジットカード不要）です。"
+        "Value AI Writerにはフリープラン（月1記事）、Notion AIにはFreeプラン、DeepL Writeには無料版があります。Doraverseには無料のFreeプランがあり、Businessには7日間の無料トライアル（クレジットカード必須）があります。"
       ],
       [
         "Value AI Writerの料金はいくらですか？",
