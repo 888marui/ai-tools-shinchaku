@@ -302,7 +302,7 @@ module.exports = {
     ]
   },
   "gemini-muryou-dekirukoto": {
-    "lead": "Geminiは無料でも画像の生成と編集、Deep Research、Gemini Live、Canvas、Gemを使えます。上限は回数ではなく計算量ベースで5時間ごとにリセットされ、もっと使いたい人はGoogle AI Plus（月725円・無料版の2倍）やPro（月2,900円・4倍）が選べます。",
+    "lead": "Geminiは無料でも画像の生成と編集、Deep Research、Gemini Live、Canvas、Skillsを使えます。上限は回数ではなく計算量ベースで5時間ごとにリセットされ、もっと使いたい人はGoogle AI Plus（月725円・無料版の2倍）やPro（月2,900円・4倍）が選べます。",
     "recommend": [
       [
         "無料（AIプランなし）",
