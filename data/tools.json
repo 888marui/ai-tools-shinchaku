@@ -1471,14 +1471,14 @@
       "社内情報をもとにした質問への回答",
       "コード作成と実行"
     ],
-    "pricing": "未確認",
+    "pricing": "Team Standard 1シート月$20〜（年払い、月払い$25）／Team Premium 同$100〜（年払い、月払い$125）／Enterprise 同$30〜／Pay-as-you-go シート料金$0＋従量課金。Gemini agent等の機能はTeam Standard／Premiumのオンライン購入でのみ利用できると公式料金ページに注記されています。Google Workspace契約者は、Gemini agentがWorkspaceプランに含まれると案内されています（Google公式料金ページを2026-12-19に確認）。",
     "japanese": "日本語対応は未確認です。",
     "added": "2026-10-16",
-    "checked": "2026-11-18",
+    "checked": "2026-12-19",
     "affiliate": null,
-    "cheapest": "未確認",
+    "cheapest": "Team Standard 1シート月$20〜（年払い）",
     "more": {
-      "checked": "2026年11月18日",
+      "checked": "2026年12月19日",
       "diff": [
         [
           "copilot",
@@ -1495,14 +1495,19 @@
         "コストや権限を管理しながら組織で使いたい管理者（仕事に合わせたモデル振り分けやリアルタイムの支出上限など、コスト管理とガバナンスの仕組みが発表されている）"
       ],
       "notFit": [
-        "料金を比べてから選びたい人（公式ブログは機能の発表が中心で、料金や個人向けプランは示されていない）",
+        "個人で無料・低価格で試したい人（料金はチーム・組織向けのシート課金が中心で、個人向けプランは公式料金ページに示されていない）",
         "対話しながら細かく指示を出したい人（目標を渡して成果物を受け取る使い方が中心に据えられ、長時間の作業もクラウド側で進み続ける形）",
         "Googleのサービスを使っていない組織の人（Gmailやドライブなど、Workspaceのデータや仕事の履歴を前提に文脈を理解する設計になっている）"
       ],
       "sources": [
-        "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
+        "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+        "https://cloud.google.com/gemini/pricing"
       ],
       "faq": [
+        [
+          "Gemini agentの料金はいくらですか？",
+          "Google公式料金ページでは、Team Standardが1シート月$20〜（年払い、月払い$25）、Team Premiumが同$100〜（年払い、月払い$125）、Enterpriseが同$30〜、Pay-as-you-goはシート料金$0＋従量課金です。Gemini agent等の機能はTeam Standard／Premiumのオンライン購入でのみ利用できると注記されています。Google Workspace契約者はWorkspaceプランに含まれると案内されています（2026-12-19に確認）。"
+        ],
         [
           "Gemini agentはどこで使えますか？",
           "Gmail・ドライブ・ドキュメント・スプレッドシート・スライド・チャット・カレンダーといったGoogle Workspaceの画面の中で直接使えます。ほかにも、ウェブ、iOS・Androidアプリ、Windows・Macのデスクトップ、SlackやMicrosoft 365からもアクセスできます。1つの入力欄に目的を伝えると、計画を立て、ツールやスキルを使って作業を進めます（Google Cloud公式ブログを2026-11-18に確認）。"
