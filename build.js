@@ -437,7 +437,7 @@ fs.writeFileSync(OUT+'/_headers',require('./headers.js').text());fs.writeFileSyn
 console.log('built',tools.length);
 
 // llms.txt（自動生成）
-require('fs').writeFileSync(require('path').join(__dirname,OUT,'llms.txt'),`# ${SITE}\n\n> 新しく出た・更新されたAIツールを日本語で紹介するサイトです。料金や機能は各公式サイトで確認し、確認できない項目は「未確認」と書いています。運営：ラク先生。\n\n- トップ: ${BASE}/\n- 記事一覧: ${BASE}/articles/\n- 無料で使えるAIツール一覧: ${BASE}/articles/muryou-ai-tool-ichiran/\n- カテゴリ: ${BASE}/categories/\n\n## 記事\n\n${artsL.map(a=>`- [${a.title}](${BASE}/articles/${a.slug}/): ${a.desc}（更新日 ${a.updated||a.date}）`).join('\n')}\n`);
+require('fs').writeFileSync(require('path').join(__dirname,OUT,'llms.txt'),`# ${SITE}\n\n> 新しく出た・更新されたAIツールを日本語で紹介するサイトです。料金や機能は各公式サイトで確認し、確認できない項目は「未確認」と書いています。運営：ラク先生。更新日 ${siteLast}。\n\n- トップ: ${BASE}/\n- 記事一覧: ${BASE}/articles/\n- 無料で使えるAIツール一覧: ${BASE}/articles/muryou-ai-tool-ichiran/\n- カテゴリ: ${BASE}/categories/\n\n## ツール\n\n${tools.map(t=>`- [${t.name}](${BASE}/tools/${t.slug}/): ${t.summary}（確認日 ${t.checked||t.added}）`).join('\n')}\n\n## 記事\n\n${artsL.map(a=>`- [${a.title}](${BASE}/articles/${a.slug}/): ${a.desc}（更新日 ${a.updated||a.date}）`).join('\n')}\n`);
 
 // 読者向け文面の言い回しをやわらげる（事実は変えない。2026-10-21）
 {const fs=require('fs'),path=require('path');const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
