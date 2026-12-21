@@ -3603,7 +3603,12 @@
     "added": "2026-10-27",
     "checked": "2026-11-17",
     "description": "長い動画からショート動画を作るOpusClip。AI字幕と縦長への自動調整に対応し、無料プランは月60クレジットです。",
-    "affiliate": null,
+    "affiliate": {
+      "url": "https://opus.pro/?via=kazuya",
+      "asp": "OpusClip Partner Program（公式）",
+      "label": "OpusClipを無料で試す",
+      "disclosure": "PR：上のボタンはOpusClip公式パートナープログラムのアフィリエイトリンク（広告）です。リンク先で有料プランの契約があると、運営者が紹介報酬を受け取ることがあります。掲載内容は報酬で変えていません。"
+    },
     "more": {
       "fit": [
         "長い動画やライブ配信から、YouTubeショート・TikTok・Instagramリール用の短い動画を作りたい人",
