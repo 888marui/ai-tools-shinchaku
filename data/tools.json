@@ -1471,14 +1471,14 @@
       "社内情報をもとにした質問への回答",
       "コード作成と実行"
     ],
-    "pricing": "未確認",
+    "pricing": "Team Standard 1シート月$20〜（年払い、月払い$25）／Team Premium 同$100〜（年払い、月払い$125）／Enterprise 同$30〜／Pay-as-you-go シート料金$0＋従量課金。Gemini agent等の機能はTeam Standard／Premiumのオンライン購入でのみ利用できると公式料金ページに注記されています。Google Workspace契約者は、Gemini agentがWorkspaceプランに含まれると案内されています（Google公式料金ページを2026-12-19に確認）。",
     "japanese": "日本語対応は未確認です。",
     "added": "2026-10-16",
-    "checked": "2026-11-18",
+    "checked": "2026-12-19",
     "affiliate": null,
-    "cheapest": "未確認",
+    "cheapest": "Team Standard 1シート月$20〜（年払い）",
     "more": {
-      "checked": "2026年11月18日",
+      "checked": "2026年12月19日",
       "diff": [
         [
           "copilot",
@@ -1495,14 +1495,19 @@
         "コストや権限を管理しながら組織で使いたい管理者（仕事に合わせたモデル振り分けやリアルタイムの支出上限など、コスト管理とガバナンスの仕組みが発表されている）"
       ],
       "notFit": [
-        "料金を比べてから選びたい人（公式ブログは機能の発表が中心で、料金や個人向けプランは示されていない）",
+        "個人で無料・低価格で試したい人（料金はチーム・組織向けのシート課金が中心で、個人向けプランは公式料金ページに示されていない）",
         "対話しながら細かく指示を出したい人（目標を渡して成果物を受け取る使い方が中心に据えられ、長時間の作業もクラウド側で進み続ける形）",
         "Googleのサービスを使っていない組織の人（Gmailやドライブなど、Workspaceのデータや仕事の履歴を前提に文脈を理解する設計になっている）"
       ],
       "sources": [
-        "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
+        "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+        "https://cloud.google.com/gemini/pricing"
       ],
       "faq": [
+        [
+          "Gemini agentの料金はいくらですか？",
+          "Google公式料金ページでは、Team Standardが1シート月$20〜（年払い、月払い$25）、Team Premiumが同$100〜（年払い、月払い$125）、Enterpriseが同$30〜、Pay-as-you-goはシート料金$0＋従量課金です。Gemini agent等の機能はTeam Standard／Premiumのオンライン購入でのみ利用できると注記されています。Google Workspace契約者はWorkspaceプランに含まれると案内されています（2026-12-19に確認）。"
+        ],
         [
           "Gemini agentはどこで使えますか？",
           "Gmail・ドライブ・ドキュメント・スプレッドシート・スライド・チャット・カレンダーといったGoogle Workspaceの画面の中で直接使えます。ほかにも、ウェブ、iOS・Androidアプリ、Windows・Macのデスクトップ、SlackやMicrosoft 365からもアクセスできます。1つの入力欄に目的を伝えると、計画を立て、ツールやスキルを使って作業を進めます（Google Cloud公式ブログを2026-11-18に確認）。"
@@ -1948,14 +1953,14 @@
       "母子手帳や通知書を撮影してTODOにする",
       "子育ての悩みをAIに相談する（Yahoo!知恵袋の回答も表示）"
     ],
-    "pricing": "未確認",
+    "pricing": "無料版あり（Agent i共通）。有料の「Agent i+ プラン」は月額480円（税込、2026年12月17日提供開始）で、LINEアプリとYahoo! JAPANのPC／WEBブラウザーでの対象機能の使用量が無料版の3倍。LYPプレミアム非会員でも単独加入可。Agent iアプリとYahoo! JAPANアプリは現時点で使用量拡大の対象外。「子育て」エージェント単独の料金記載はなく、Agent i共通の利用条件です（LINEヤフー公式リリースを2026-12-20に確認）",
     "japanese": "日本語に対応しています（日本企業の日本語サービスです）。",
     "added": "2026-10-17",
-    "checked": "2026-11-18",
+    "checked": "2026-12-20",
     "affiliate": null,
-    "cheapest": "未確認",
+    "cheapest": "Agent i+ プラン 月額480円（税込）",
     "more": {
-      "checked": "2026年11月18日",
+      "checked": "2026年12月20日",
       "diff": [
         [
           "chatgpt",
@@ -1978,7 +1983,8 @@
       ],
       "sources": [
         "https://www.lycorp.co.jp/ja/news/release/020891/",
-        "https://events.yahoo.co.jp/agent-i/"
+        "https://events.yahoo.co.jp/agent-i/",
+        "https://www.lycorp.co.jp/ja/news/release/021063/"
       ],
       "faq": [
         [
@@ -1996,6 +2002,10 @@
         [
           "「LINE」アプリ以外（ヤフーのサービス）からも使えますか？",
           "提供開始時点ではスマートフォンの「LINE」アプリ限定です。ヤフーサービスからの利用は順次対応予定と案内されています（LINEヤフー公式リリースを2026-11-18に確認）。"
+        ],
+        [
+          "料金はかかりますか？",
+          "Agent iには無料版があり、「子育て」エージェント単独の料金記載はありません。2026年12月17日に有料の「Agent i+ プラン」（月額480円・税込）が提供開始され、LINEアプリとYahoo! JAPANのPC／WEBブラウザーでの対象機能の使用量が無料版の3倍になります。LYPプレミアム非会員でも単独で加入でき、登録はLINEアプリから行います。Agent iアプリとYahoo! JAPANアプリは現時点で使用量拡大の対象外です（LINEヤフー公式リリースを2026-12-20に確認）。"
         ]
       ]
     }
@@ -2160,30 +2170,32 @@
     "name": "Free WebAccess（treg）",
     "category": "開発",
     "url": "https://treg.to/web-access",
-    "summary": "AIエージェント用のツールをまとめて呼び出せるオープンソースの「treg」が提供する、Web検索とページ読み取りの仕組み。まず無料のTinyFishで試し、空振りやブロックのときは次の提供元に自動で切り替える。どの提供元が答え、いくらかかったかも結果と一緒に返す。",
+    "summary": "AIエージェント用のツールをまとめて呼び出せるオープンソースの「treg」が提供する、Web検索とページ読み取りの仕組み。まずTinyFishで試し、空振りやブロックのときは次の提供元に自動で切り替える。検索・読み取りとも成功1回$0.00099の従量課金で、どの提供元が答え、いくらかかったかも結果と一緒に返す。",
     "uses": [
-      "AIエージェントに無料でWeb検索・ページ読み取りをさせる",
+      "AIエージェントにWeb検索・ページ読み取りをさせる（成功1回$0.00099の従量課金）",
       "読めなかったページを別の提供元で取り直す",
       "SNS・通販・レビューなどのデータを1つのAPIで取得する（有料）"
     ],
-    "pricing": "Web検索とページ読み取りはTinyFish経由で無料。切り替え先の提供元やSNS・通販などのデータは1回ごとの従量課金。新規の認証済みアカウントに1回だけ$1.00の無料分。利用にはtregへのログイン（GitHubまたはメールのワンタイムコード）が必要（公式ページ・GitHub 2026/10/17確認）",
+    "pricing": "Web検索（tinyfish.web.search）とページ読み取り（tinyfish.web.fetch）は成功1回$0.00099の従量課金（検索結果なし・エラーURLは無料）。TinyFishを指定しても無料にはなりません。自分のTinyFishキーを登録した場合はtreg側の課金なし。切り替え先の提供元やSNS・通販などのデータも1回ごとの従量課金。新規の認証済みアカウントに1回だけ$1.00の無料クレジット。利用にはtregへのログイン（GitHubまたはメールのワンタイムコード）が必要（公式料金表・公式スキル文書を2026-12-20に確認）",
     "japanese": "日本語対応は未確認です。",
     "added": "2026-10-17",
-    "checked": "2026-11-18",
+    "checked": "2026-12-20",
     "affiliate": null,
-    "cheapest": "従量課金",
+    "cheapest": "従量課金（検索・読み取り成功1回$0.00099）",
     "more": {
-      "checked": "2026年11月18日",
+      "checked": "2026年12月20日",
       "diff": [
         [
           "tinyfish-search-fetch",
-          "Free WebAccessはtregの仕組みで、まず無料のTinyFishで検索・ページ読み取りを試し、空振りやブロックのときは次の提供元に自動で切り替えます（切り替え先は従量課金）。TinyFish Search / Fetchを直接使う場合は、TinyFishのAPIを自分で呼び出します（Search・Fetchは無料、カード登録不要）。"
+          "Free WebAccessはtregの仕組みで、まずTinyFishで検索・ページ読み取りを試し、空振りやブロックのときは次の提供元に自動で切り替えます（検索・読み取りとも成功1回$0.00099の従量課金で、切り替え先も従量課金）。TinyFish Search / Fetchを直接使う場合は、TinyFishのAPIを自分で呼び出します（Search・Fetchは無料、カード登録不要）。"
         ]
       ],
       "sources": [
         "https://treg.to/web-access",
         "https://www.tinyfish.ai/free-search-fetch",
-        "https://github.com/superdesigndev/treg"
+        "https://github.com/superdesigndev/treg",
+        "https://treg.to/tools/tinyfish",
+        "https://treg.to/skills/web-access/SKILL.md"
       ],
       "faq": [
         [
@@ -2192,7 +2204,7 @@
         ],
         [
           "無料で使えますか？",
-          "Web検索とページ読み取りは、まず無料のTinyFishで試すため、その範囲は無料です。空振りやブロックで次の提供元に切り替わった場合は、提供元ごとの従量課金になります。新規の認証済みアカウントには、対象のチーム作成時に1回だけ$1.00分の無料枠が付きます（公式ページ・公式GitHubを2026-11-18に確認）。"
+          "Web検索とページ読み取りは無料ではなく、成功1回$0.00099の従量課金です（検索結果なし・エラーURLは無料）。TinyFishを指定しても無料にはなりません。自分のTinyFishキーを登録した場合はtreg側の課金がありません。新規の認証済みアカウントには、1回だけ$1.00分の無料クレジットが付きます（公式料金表・公式スキル文書を2026-12-20に確認）。"
         ],
         [
           "どの提供元が答えたかは分かりますか？",
@@ -3136,10 +3148,10 @@
       "録音内容のAI要約・議事録作成",
       "ランニング中や移動中などのハンズフリー音声メモ（NotePin）"
     ],
-    "pricing": "デバイス：Plaud Note Pro ¥30,800（Flow Edition ¥29,700）／Plaud NotePin S ¥28,600／Plaud Note ¥27,500／Plaud NotePin ¥27,500／Plaud One ¥44,000（ウェイトリスト受付中）（いずれも税込）。AIプラン（個人向け）：Starter 無料（毎月300分の文字起こし）／Pro 月額請求¥3,000/月・年額一括¥16,800（月あたり¥1,400、毎月1,200分）／Unlimited 月額請求¥5,000/月・年額一括¥40,000（月あたり約¥3,333、文字起こし無制限・1日最大24時間）。法人向けTeam 1ユーザー月額¥6,270（月額請求）・月あたり¥4,216.67（年額一括）、2026年11月30日までの申込みは特典価格あり。追加の文字起こしパッケージ：600分 ¥2,000／3000分 ¥10,000／6000分 ¥15,000（税込）。公式料金ページ・公式ストアで確認",
+    "pricing": "デバイス：Plaud Note Pro ¥30,800（Flow Edition ¥29,700）／Plaud NotePin S ¥28,600／Plaud Note ¥22,000（-20%表示、通常価格¥27,500、終了日は公式表示なし）／Plaud NotePin ¥27,500／Plaud One ¥36,300（一般販売開始）（いずれも税込）。AIプラン（個人向け）：Starter 無料（毎月300分の文字起こし）／Pro 月額請求¥3,000/月・年額一括¥16,800（月あたり¥1,400、毎月1,200分）／Unlimited 月額請求¥5,000/月・年額一括¥40,000（月あたり約¥3,333、文字起こし無制限・1日最大24時間）。法人向けTeam 1ユーザー月額¥6,270（月額請求）・月あたり¥4,216.67（年額一括）、2026年11月30日までの申込みは特典価格あり。追加の文字起こしパッケージ：600分 ¥2,000／3000分 ¥10,000／6000分 ¥15,000（税込）。本体価格は2026-12-24に公式ストアで確認、AIプランは公式料金ページ・公式ストアで確認",
     "japanese": "日本語に対応しています（日本語の公式サイトと日本語のサポート窓口 support-jp@plaud.ai があり、112ヶ国語の文字起こしに対応すると記載されています）。",
     "added": "2026-10-20",
-    "checked": "2026-11-20",
+    "checked": "2026-12-24",
     "description": "AIボイスレコーダーPlaud（プラウド）の本体価格、無料Starterの毎月300分、Pro（¥3,000/月・年¥16,800）・Unlimited（¥5,000/月・年¥40,000）の料金、追加パッケージ、日本語対応を公式サイトの情報で整理。",
     "affiliate": {
       "url": "https://px.a8.net/svt/ejp?a8mat=3ZFOPI+E0A7PE+5J4W+5YZ76",
@@ -3156,7 +3168,7 @@
         "チームで録音データやデバイスをまとめて管理したい組織（法人向けTeamプラン）"
       ],
       "notFit": [
-        "機器を買わずにすぐ始めたい人（デバイスの購入が必要。本体は¥27,500〜¥30,800・税込、Plaud Oneは¥44,000でウェイトリスト受付中）",
+        "機器を買わずにすぐ始めたい人（デバイスの購入が必要。本体は¥22,000〜¥36,300・税込。Plaud Noteは通常価格¥27,500の-20%表示で¥22,000、終了日は公式表示なし。Plaud Oneは¥36,300で一般販売開始）",
         "請求書払い（後払い）で契約したい法人（Teamプランは現時点で請求書払いに未対応と公式料金ページに記載）"
       ],
       "diff": [
@@ -3166,7 +3178,7 @@
         ],
         [
           "notta-memo-pro",
-          "Notta Memo ProはNottaのカード型AIボイスレコーダーで、本体のみ¥29,700（税込）に毎月600分のハードウェアプランが付きます（公式ストアの記載・2026-11-18確認）。Plaudは本体¥27,500〜（税込）で、無料のStarterプランは毎月300分です。"
+          "Notta Memo ProはNottaのカード型AIボイスレコーダーで、本体のみ¥29,700（税込）に毎月600分のハードウェアプランが付きます（公式ストアの記載・2026-11-18確認）。Plaudは本体¥22,000〜（税込、Plaud Noteの-20%表示価格。通常価格¥27,500、終了日は公式表示なし）で、無料のStarterプランは毎月300分です。"
         ],
         [
           "automemo",
@@ -3185,7 +3197,9 @@
         "https://shop.notta.ai/ja-jp/products/notta-memo-pro",
         "https://jp.plaud.ai/pages/plaud-desktop",
         "https://jp.plaud.ai/pages/plaud-intelligence",
-        "https://jp.plaud.ai/blogs/news/plaud-desktop"
+        "https://jp.plaud.ai/blogs/news/plaud-desktop",
+        "https://jp.plaud.ai/products/plaud-one",
+        "https://jp.plaud.ai/products/plaud-note-ai-voice-recorder"
       ],
       "faq": [
         [
@@ -3194,7 +3208,7 @@
         ],
         [
           "Plaud（プラウド）は無料で使えますか？",
-          "本体の購入が前提です。対象の本体（Plaud Note Pro・Plaud Note・Plaud NotePin S・Plaud NotePin・Plaud One）では、無料のStarterプランで毎月300分の文字起こしが使えます。無料の300分を使い切った場合は、次の月のリセット日時まで待つか、Proプランにアップグレードすると公式FAQに記載されています（2026-11-20確認）。"
+          "本体の購入が前提です。対象の本体（Plaud Note Pro・Plaud Note・Plaud NotePin S・Plaud NotePin・Plaud One）では、無料のStarterプランで毎月300分の文字起こしが使えます。無料の300分を使い切った場合は、次の月のリセット日時まで待つか、Proプランにアップグレードすると公式FAQに記載されています（2026-12-24確認）。"
         ],
         [
           "ProとUnlimitedの料金と違いは？",
@@ -3213,22 +3227,24 @@
           "あります。公式サイトの「プラットフォーム & アプリ」では、Plaud Mobile App、Plaud Web、Plaud Desktopが案内されています。Plaud Webは、どのブラウザからでも使えるAIワークスペースです。Plaud Desktopは、ボットを会議に参加させず、デスクトップのシステム音声を記録してオンライン会議（Zoom・Google Meet・Microsoft Teamsなど）を残すアプリで、Plaud Webからダウンロードできます。公式お知らせでは、Plaud Note、Plaud Note Pro、Plaud NotePinなどのPlaud AIボイスレコーダーをお持ちのユーザー限定で、追加費用なしで利用できると記載されています。利用時に本体の接続や起動は不要ですが、新規ユーザーは先にPlaudアプリでデバイスの紐付けが必要です（公式のPlaud Desktopページ、Plaud Intelligenceページ、公式お知らせを2026年11月24日に確認）。"
         ]
       ],
-      "checked": "2026-11-20"
+      "checked": "2026-12-24"
     },
     "extraCategories": [
       "AIガジェット"
     ],
     "gadget": {
       "maker": "Plaud",
-      "price": "Plaud Note ¥27,500／Plaud NotePin ¥27,500／Plaud NotePin S ¥28,600／Plaud Note Pro ¥30,800（Flow Edition ¥29,700）／Plaud One ¥44,000（いずれも税込）",
-      "priceShort": "本体 ¥27,500〜（税込）",
-      "priceChecked": "2026-11-20",
+      "price": "Plaud Note ¥22,000（-20%表示、通常価格¥27,500、終了日は公式表示なし）／Plaud NotePin ¥27,500／Plaud NotePin S ¥28,600／Plaud Note Pro ¥30,800（Flow Edition ¥29,700）／Plaud One ¥36,300（一般販売開始）（いずれも税込）",
+      "priceShort": "本体 ¥22,000〜（税込）",
+      "priceChecked": "2026-12-24",
       "subscription": "任意。無料のStarterプランで毎月300分の文字起こし。多く使うならPro（¥3,000/月・年額¥16,800）・Unlimited（¥5,000/月・年額¥40,000）。年額は税込",
       "apps": "Plaudアプリ（App Store・Google Playで配布）、Plaud Web、Plaud Desktop（Plaudデバイス購入者のみ）",
       "sources": [
         "https://jp.plaud.ai/",
         "https://jp.plaud.ai/pages/plaud-ai-plan-pricing",
-        "https://jp.plaud.ai/pages/app-faq"
+        "https://jp.plaud.ai/pages/app-faq",
+        "https://jp.plaud.ai/products/plaud-one",
+        "https://jp.plaud.ai/products/plaud-note-ai-voice-recorder"
       ]
     },
     "amazon": {
@@ -3591,7 +3607,12 @@
     "added": "2026-10-27",
     "checked": "2026-11-17",
     "description": "長い動画からショート動画を作るOpusClip。AI字幕と縦長への自動調整に対応し、無料プランは月60クレジットです。",
-    "affiliate": null,
+    "affiliate": {
+      "url": "https://opus.pro/?via=kazuya",
+      "asp": "OpusClip Partner Program（公式）",
+      "label": "OpusClipを無料で試す",
+      "disclosure": "PR：上のボタンはOpusClip公式パートナープログラムのアフィリエイトリンク（広告）です。リンク先で有料プランの契約があると、運営者が紹介報酬を受け取ることがあります。掲載内容は報酬で変えていません。"
+    },
     "more": {
       "fit": [
         "長い動画やライブ配信から、YouTubeショート・TikTok・Instagramリール用の短い動画を作りたい人",
@@ -3913,10 +3934,10 @@
       "通話の録音（通話／対面を自動で識別と記載）",
       "録音内容のAI要約・翻訳の確認（Nottaアプリと連携）"
     ],
-    "pricing": "本体のみ ¥29,700（税込・ハードウェアプラン 毎月600分つき）／本体＋Notta プレミアムプラン1年分 ¥41,800（税込・毎月1,800分）／本体＋Notta ビジネスプラン1年分 ¥56,100（税込・文字起こし無制限）",
+    "pricing": "本体のみ ¥29,700（税込・ハードウェアプラン 毎月600分つき）／本体＋Notta プレミアムプラン1年分 ¥41,800（税込・毎月1,800分）／本体＋Notta ビジネスプラン1年分 ¥56,100（税込・文字起こし無制限）。公式ストアでは2026年12月27日まで歳末セール15%OFFで、本体のみ¥25,245／プレミアム1年セット¥35,530／ビジネス1年セット¥47,685（いずれも税込、2026-12-24確認）",
     "japanese": "日本語の公式ストアがあります。録音と文字起こしは日本（東京リージョン）のサーバーに保存されると記載されています。",
     "added": "2026-11-09",
-    "checked": "2026-11-18",
+    "checked": "2026-12-24",
     "affiliate": null,
     "cheapest": "本体 ¥29,700（税込）",
     "gadget": {
@@ -3933,7 +3954,7 @@
       ]
     },
     "more": {
-      "checked": "2026年11月18日",
+      "checked": "2026年12月24日",
       "fit": [
         "対面の会議や商談が多く、スマホを出さずに録音したい人",
         "すでにNottaを使っていて、録音を同じアカウントでまとめたい人"
