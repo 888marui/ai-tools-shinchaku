@@ -3148,10 +3148,10 @@
       "録音内容のAI要約・議事録作成",
       "ランニング中や移動中などのハンズフリー音声メモ（NotePin）"
     ],
-    "pricing": "デバイス：Plaud Note Pro ¥30,800（Flow Edition ¥29,700）／Plaud NotePin S ¥28,600／Plaud Note ¥27,500／Plaud NotePin ¥27,500／Plaud One ¥44,000（ウェイトリスト受付中）（いずれも税込）。AIプラン（個人向け）：Starter 無料（毎月300分の文字起こし）／Pro 月額請求¥3,000/月・年額一括¥16,800（月あたり¥1,400、毎月1,200分）／Unlimited 月額請求¥5,000/月・年額一括¥40,000（月あたり約¥3,333、文字起こし無制限・1日最大24時間）。法人向けTeam 1ユーザー月額¥6,270（月額請求）・月あたり¥4,216.67（年額一括）、2026年11月30日までの申込みは特典価格あり。追加の文字起こしパッケージ：600分 ¥2,000／3000分 ¥10,000／6000分 ¥15,000（税込）。公式料金ページ・公式ストアで確認",
+    "pricing": "デバイス：Plaud Note Pro ¥30,800（Flow Edition ¥29,700）／Plaud NotePin S ¥28,600／Plaud Note ¥22,000（-20%表示、通常価格¥27,500、終了日は公式表示なし）／Plaud NotePin ¥27,500／Plaud One ¥36,300（一般販売開始）（いずれも税込）。AIプラン（個人向け）：Starter 無料（毎月300分の文字起こし）／Pro 月額請求¥3,000/月・年額一括¥16,800（月あたり¥1,400、毎月1,200分）／Unlimited 月額請求¥5,000/月・年額一括¥40,000（月あたり約¥3,333、文字起こし無制限・1日最大24時間）。法人向けTeam 1ユーザー月額¥6,270（月額請求）・月あたり¥4,216.67（年額一括）、2026年11月30日までの申込みは特典価格あり。追加の文字起こしパッケージ：600分 ¥2,000／3000分 ¥10,000／6000分 ¥15,000（税込）。本体価格は2026-12-24に公式ストアで確認、AIプランは公式料金ページ・公式ストアで確認",
     "japanese": "日本語に対応しています（日本語の公式サイトと日本語のサポート窓口 support-jp@plaud.ai があり、112ヶ国語の文字起こしに対応すると記載されています）。",
     "added": "2026-10-20",
-    "checked": "2026-11-20",
+    "checked": "2026-12-24",
     "description": "AIボイスレコーダーPlaud（プラウド）の本体価格、無料Starterの毎月300分、Pro（¥3,000/月・年¥16,800）・Unlimited（¥5,000/月・年¥40,000）の料金、追加パッケージ、日本語対応を公式サイトの情報で整理。",
     "affiliate": {
       "url": "https://px.a8.net/svt/ejp?a8mat=3ZFOPI+E0A7PE+5J4W+5YZ76",
@@ -3168,7 +3168,7 @@
         "チームで録音データやデバイスをまとめて管理したい組織（法人向けTeamプラン）"
       ],
       "notFit": [
-        "機器を買わずにすぐ始めたい人（デバイスの購入が必要。本体は¥27,500〜¥30,800・税込、Plaud Oneは¥44,000でウェイトリスト受付中）",
+        "機器を買わずにすぐ始めたい人（デバイスの購入が必要。本体は¥22,000〜¥36,300・税込。Plaud Noteは通常価格¥27,500の-20%表示で¥22,000、終了日は公式表示なし。Plaud Oneは¥36,300で一般販売開始）",
         "請求書払い（後払い）で契約したい法人（Teamプランは現時点で請求書払いに未対応と公式料金ページに記載）"
       ],
       "diff": [
@@ -3178,7 +3178,7 @@
         ],
         [
           "notta-memo-pro",
-          "Notta Memo ProはNottaのカード型AIボイスレコーダーで、本体のみ¥29,700（税込）に毎月600分のハードウェアプランが付きます（公式ストアの記載・2026-11-18確認）。Plaudは本体¥27,500〜（税込）で、無料のStarterプランは毎月300分です。"
+          "Notta Memo ProはNottaのカード型AIボイスレコーダーで、本体のみ¥29,700（税込）に毎月600分のハードウェアプランが付きます（公式ストアの記載・2026-11-18確認）。Plaudは本体¥22,000〜（税込、Plaud Noteの-20%表示価格。通常価格¥27,500、終了日は公式表示なし）で、無料のStarterプランは毎月300分です。"
         ],
         [
           "automemo",
@@ -3197,7 +3197,9 @@
         "https://shop.notta.ai/ja-jp/products/notta-memo-pro",
         "https://jp.plaud.ai/pages/plaud-desktop",
         "https://jp.plaud.ai/pages/plaud-intelligence",
-        "https://jp.plaud.ai/blogs/news/plaud-desktop"
+        "https://jp.plaud.ai/blogs/news/plaud-desktop",
+        "https://jp.plaud.ai/products/plaud-one",
+        "https://jp.plaud.ai/products/plaud-note-ai-voice-recorder"
       ],
       "faq": [
         [
@@ -3206,7 +3208,7 @@
         ],
         [
           "Plaud（プラウド）は無料で使えますか？",
-          "本体の購入が前提です。対象の本体（Plaud Note Pro・Plaud Note・Plaud NotePin S・Plaud NotePin・Plaud One）では、無料のStarterプランで毎月300分の文字起こしが使えます。無料の300分を使い切った場合は、次の月のリセット日時まで待つか、Proプランにアップグレードすると公式FAQに記載されています（2026-11-20確認）。"
+          "本体の購入が前提です。対象の本体（Plaud Note Pro・Plaud Note・Plaud NotePin S・Plaud NotePin・Plaud One）では、無料のStarterプランで毎月300分の文字起こしが使えます。無料の300分を使い切った場合は、次の月のリセット日時まで待つか、Proプランにアップグレードすると公式FAQに記載されています（2026-12-24確認）。"
         ],
         [
           "ProとUnlimitedの料金と違いは？",
@@ -3225,22 +3227,24 @@
           "あります。公式サイトの「プラットフォーム & アプリ」では、Plaud Mobile App、Plaud Web、Plaud Desktopが案内されています。Plaud Webは、どのブラウザからでも使えるAIワークスペースです。Plaud Desktopは、ボットを会議に参加させず、デスクトップのシステム音声を記録してオンライン会議（Zoom・Google Meet・Microsoft Teamsなど）を残すアプリで、Plaud Webからダウンロードできます。公式お知らせでは、Plaud Note、Plaud Note Pro、Plaud NotePinなどのPlaud AIボイスレコーダーをお持ちのユーザー限定で、追加費用なしで利用できると記載されています。利用時に本体の接続や起動は不要ですが、新規ユーザーは先にPlaudアプリでデバイスの紐付けが必要です（公式のPlaud Desktopページ、Plaud Intelligenceページ、公式お知らせを2026年11月24日に確認）。"
         ]
       ],
-      "checked": "2026-11-20"
+      "checked": "2026-12-24"
     },
     "extraCategories": [
       "AIガジェット"
     ],
     "gadget": {
       "maker": "Plaud",
-      "price": "Plaud Note ¥27,500／Plaud NotePin ¥27,500／Plaud NotePin S ¥28,600／Plaud Note Pro ¥30,800（Flow Edition ¥29,700）／Plaud One ¥44,000（いずれも税込）",
-      "priceShort": "本体 ¥27,500〜（税込）",
-      "priceChecked": "2026-11-20",
+      "price": "Plaud Note ¥22,000（-20%表示、通常価格¥27,500、終了日は公式表示なし）／Plaud NotePin ¥27,500／Plaud NotePin S ¥28,600／Plaud Note Pro ¥30,800（Flow Edition ¥29,700）／Plaud One ¥36,300（一般販売開始）（いずれも税込）",
+      "priceShort": "本体 ¥22,000〜（税込）",
+      "priceChecked": "2026-12-24",
       "subscription": "任意。無料のStarterプランで毎月300分の文字起こし。多く使うならPro（¥3,000/月・年額¥16,800）・Unlimited（¥5,000/月・年額¥40,000）。年額は税込",
       "apps": "Plaudアプリ（App Store・Google Playで配布）、Plaud Web、Plaud Desktop（Plaudデバイス購入者のみ）",
       "sources": [
         "https://jp.plaud.ai/",
         "https://jp.plaud.ai/pages/plaud-ai-plan-pricing",
-        "https://jp.plaud.ai/pages/app-faq"
+        "https://jp.plaud.ai/pages/app-faq",
+        "https://jp.plaud.ai/products/plaud-one",
+        "https://jp.plaud.ai/products/plaud-note-ai-voice-recorder"
       ]
     },
     "amazon": {
