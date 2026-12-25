@@ -4228,7 +4228,7 @@
     "uses": [
       "長い文章や資料の要約・質問",
       "文章の下書きと推敲",
-      "Artifacts（その場で作る文書や小さなツール）の作成",
+      "Artifacts（その場で作る文書や小さなツール）の作成。カメラ・マイクを使うArtifactsにも対応",
       "プログラミングの相談（Claude Codeは有料プランから）"
     ],
     "pricing": "Free $0／Pro 月払い$20・年払いは月$17（$200を一括請求）／Max $100／Ultra $200（いずれも月額・米ドル・税別）／法人向け Team（標準シート 年払い$20・月払い$25、プレミアムシート 年払い$100・月払い$125、1シートあたり・2〜150名）・Enterprise（US$20/シート〜＋利用料、最低20シート）。日本円での価格は公式ページに記載なし。無料プランの上限は「5時間ごと・毎週」で、具体的な回数は公開されていません（公式料金ページ https://claude.com/ja-jp/pricing 2026/11/13確認）",
@@ -4263,7 +4263,8 @@
         "https://support.claude.com/en/articles/8461763-where-can-i-use-claude-ai",
         "https://support.claude.com/en/articles/10769299-using-claude-in-your-preferred-language",
         "https://support.claude.com/en/articles/9517075-what-are-projects",
-        "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects"
+        "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects",
+        "https://x.com/ClaudeDevs/status/2135482569533657371"
       ],
       "checked": "2026年11月17日",
       "faq": [
@@ -4282,6 +4283,10 @@
         [
           "Claude Codeはどのプランで使えますか？",
           "Claude Codeは有料プラン（Proなど）からで、Freeには含まれません（公式料金ページを2026-11-13に確認）。"
+        ],
+        [
+          "Artifactsでカメラやマイクは使えますか？",
+          "使えます。公式アカウントの発表では、Artifactsからカメラとマイクを使えるようになり、動きに反応したり声に応答したりする小さなアプリを作れます。アクセスのたびにArtifacts側が許可を求め、Webとデスクトップの全プランで利用でき、Enterpriseはオプトインです（公式発表を2026-12-25に確認）。"
         ]
       ]
     }
