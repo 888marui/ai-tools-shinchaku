@@ -186,7 +186,7 @@ module.exports = {
     "faq": [
       [
         "無料で使えるAIツールはどれですか？",
-        "公式ページで無料プラン・無料版の記載を確かめたのは33件です。チャットはChatGPT・Claude・Google Gemini・Grok、リサーチはFelo・Perplexity、画像・デザインはNapkin AI・Krea・イルシル・Gamma・Canva AI、動画はHeyGen・Runway・Descript・Fliki・OpusClip・CapCut、音楽・音声はSuno・ElevenLabs、業務効率化はNotion AI・Manus・スブリ、議事録・文字起こしはNotta・tl;dv・Otter.ai・Fireflies.ai・Fathom、開発はCursor・v0、文章作成はラクリン・Catchy・PLaMo翻訳・Value AI Writerです。"
+        "公式ページで無料プラン・無料版の記載を確かめてこの一覧に載せたのは33件（抜粋）です。当サイト掲載151件のうち無料判定は98件（2026年12月27日時点）で、残りは開発者向けAPI・無料クレジット型・用途特化のものが中心です。チャットはChatGPT・Claude・Google Gemini・Grok、リサーチはFelo・Perplexity、画像・デザインはNapkin AI・Krea・イルシル・Gamma・Canva AI、動画はHeyGen・Runway・Descript・Fliki・OpusClip・CapCut、音楽・音声はSuno・ElevenLabs、業務効率化はNotion AI・Manus・スブリ、議事録・文字起こしはNotta・tl;dv・Otter.ai・Fireflies.ai・Fathom、開発はCursor・v0、文章作成はラクリン・Catchy・PLaMo翻訳・Value AI Writerです。"
       ],
       [
         "無料プランの上限や金額は載っていますか？",
@@ -194,7 +194,7 @@ module.exports = {
       ],
       [
         "NotebookLMやMicrosoft Copilotが載っていないのはなぜですか？",
-        "今回開いた公式ページで無料プランの記載を読み取れなかったため、一覧に入れていません。"
+        "この一覧は一般向けの用途別に絞った33件の抜粋のため、無料判定のあるツールでも載せていないものがあります。各ツールの無料枠はツール詳細ページで確認できます。"
       ],
       [
         "会議の議事録・文字起こしを無料で試せるAIは？",
