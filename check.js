@@ -51,7 +51,7 @@ if(!fs.existsSync('dist/404.html'))err('dist','404.html がない');
   if(!a.asp)err('tools.json',`${t.slug}: affiliate.asp（提供元）がない`);}
  // Amazonアソシエイト（直接・2026-11-13）：AD_HOSTS とは別に、amazon.co.jp/dp/<ASIN>?tag=aishinchaku-22 の形だけを許可する。短縮URL・検索結果・他のパラメータは不可
 const AMZ_TAG='aishinchaku-22',AMZ_SENT='Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。',AMZ_NOTE='価格・在庫はAmazonの商品ページで確認してください。';
-const isAmzHost=u=>{try{const x=new URL(u.replace(/&amp;/g,'&'));return /(^|\.)(amazon\.[a-z.]+|amzn\.[a-z]+|a\.co|amazon-adsystem\.com)$/.test(x.hostname)}catch(e){return false}};
+const isAmzHost=u=>{try{const x=new URL(u.replace(/&amp;/g,'&'));return !/(^|\.)aws\.amazon\.com$/.test(x.hostname)&&/(^|\.)(amazon\.[a-z.]+|amzn\.[a-z]+|a\.co|amazon-adsystem\.com)$/.test(x.hostname)}catch(e){return false}}; // aws.amazon.com・docs.aws.amazon.com はAWS公式ページ（Amazon Transcribe等）で、アソシエイトリンクではない（2026-12-27）
 const amzErrs=(rel,tag,href,r)=>{let x;try{x=new URL(href.replace(/&amp;/g,'&'))}catch(e){return err(rel,'Amazon リンクが読めない: '+href)}
  if(x.protocol!=='https:'||x.hostname!=='www.amazon.co.jp'||!/^\/dp\/[A-Z0-9]{10}$/.test(x.pathname))err(rel,'Amazon リンクは https://www.amazon.co.jp/dp/<ASIN> だけ（短縮URL・検索結果・他ドメインは不可）: '+href);
  else if([...x.searchParams.keys()].join()!=='tag'||x.searchParams.get('tag')!==AMZ_TAG||x.hash)err(rel,'Amazon リンクは ?tag='+AMZ_TAG+' だけ必要（他のパラメータは不可）: '+href);
