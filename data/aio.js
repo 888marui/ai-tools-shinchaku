@@ -186,7 +186,7 @@ module.exports = {
     "faq": [
       [
         "無料で使えるAIツールはどれですか？",
-        "公式ページで無料プラン・無料版の記載を確かめたのは33件です。チャットはChatGPT・Google Gemini・Grok、リサーチはFelo・Perplexity、画像・デザインはNapkin AI・Krea・イルシル・Gamma・Canva AI、動画はHeyGen・Runway・Descript・Fliki・OpusClip・CapCut、音楽・音声はSuno・ElevenLabs、業務効率化はNotion AI・Manus・スブリ、議事録・文字起こしはNotta・tl;dv・Otter.ai・Fireflies.ai・Fathom、開発はCursor・v0、文章作成はラクリン・Catchy・PLaMo翻訳・Value AI Writerです。"
+        "公式ページで無料プラン・無料版の記載を確かめたのは33件です。チャットはChatGPT・Claude・Google Gemini・Grok、リサーチはFelo・Perplexity、画像・デザインはNapkin AI・Krea・イルシル・Gamma・Canva AI、動画はHeyGen・Runway・Descript・Fliki・OpusClip・CapCut、音楽・音声はSuno・ElevenLabs、業務効率化はNotion AI・Manus・スブリ、議事録・文字起こしはNotta・tl;dv・Otter.ai・Fireflies.ai・Fathom、開発はCursor・v0、文章作成はラクリン・Catchy・PLaMo翻訳・Value AI Writerです。"
       ],
       [
         "無料プランの上限や金額は載っていますか？",
