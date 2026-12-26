@@ -11002,5 +11002,138 @@
         ]
       ]
     }
+  },
+  {
+    "slug": "amazon-polly",
+    "name": "Amazon Polly",
+    "category": "音楽・音声",
+    "url": "https://aws.amazon.com/jp/polly/pricing/",
+    "summary": "Amazon Pollyは、AWSの音声合成（テキスト読み上げ）サービスです。公式料金ページでは、最初の音声リクエストから12か月間、標準音声が月500万文字、ニューラル音声が月100万文字、Long-Form音声が月50万文字、ジェネレーティブ音声が月10万文字まで無料利用枠です。無料利用枠を超えた分は100万文字あたり標準4.00 USD、ニューラル16.00 USD、ジェネレーティブ30 USD、Long-Form 100.00 USDです。日本語（ja-JP）は標準・ニューラル音声が公式ドキュメントに案内されています。日本円価格と税の扱いは未確認です。",
+    "uses": [
+      "標準音声の読み上げ（無料利用枠は最初の12か月・月500万文字、超過分は100万文字あたり4.00 USD。Speech Marksのリクエストも同じ単価です）",
+      "ニューラル音声の読み上げ（無料利用枠は最初の12か月・月100万文字、超過分は100万文字あたり16.00 USD。日本語はTakumi・Kazuha・Tomokoがニューラル音声です）",
+      "ジェネレーティブ音声・Long-Form音声（無料利用枠は最初の12か月で月10万文字・月50万文字、超過分は100万文字あたり30 USD・100.00 USD。日本語の音声は公式一覧にありません）"
+    ],
+    "pricing": "無料枠（最初の12か月、標準音声は月500万文字／ニューラル音声は月100万文字まで）／従量課金（米ドル、音声またはSpeech Marksのメタデータに変換したテキストの文字数で毎月課金。無料利用枠は最初の音声リクエストから12か月間で、標準音声は月500万文字、ニューラル音声は月100万文字、Long-Form音声は月50万文字、ジェネレーティブ音声は月10万文字までです。標準・ニューラル・Long-Formは音声またはSpeech Marksのリクエスト、ジェネレーティブは音声リクエストが対象です。無料利用枠を超えた分は100万文字あたり標準音声4.00 USD、ニューラル音声16.00 USD、ジェネレーティブ音声30 USD、Long-Form音声100.00 USDです）。生成した音声はキャッシュして追加料金なしで再生できると公式ページに案内されています。2025年7月15日以降、AWSの新規のお客様には最大200 USDの無料利用枠クレジットが付与され、Amazon Pollyにも適用できると案内されています（無料プランはアカウント作成後6か月間、クレジットは作成日から12か月以内に使用）。日本円価格と税の扱いは未確認です（公式料金ページを2026-12-27に確認）",
+    "japanese": "公式ドキュメントの音声一覧では、日本語（ja-JP）はMizuki・Takumi・Kazuha・Tomokoの4音声で、ニューラル音声はTakumi・Kazuha・Tomoko、標準音声はMizuki・Takumiです。ジェネレーティブ音声とLong-Form音声の日本語音声は一覧にありません。日本語の管理画面表示については未確認です（2026-12-27確認）",
+    "added": "2026-12-27",
+    "checked": "2026-12-27",
+    "affiliate": null,
+    "cheapest": "月500万文字無料（標準・最初の12か月）／超過分は標準100万文字4.00 USD、ニューラル16.00 USD",
+    "fit": [
+      "AWSの中で音声合成を使いたい人（最初の12か月は標準音声が月500万文字まで無料利用枠です）",
+      "日本語のニューラル音声を文字単価で使いたい人（Takumi・Kazuha・Tomoko、超過分は100万文字あたり16.00 USDです）",
+      "生成した音声をキャッシュして繰り返し再生したい人（追加料金なしで再生できると公式ページに案内されています）"
+    ],
+    "diff": "Amazon Pollyは最初の12か月、標準音声が月500万文字・ニューラル音声が月100万文字まで無料利用枠で、超過分は100万文字あたり標準4.00 USD・ニューラル16.00 USDです。Google Cloud Text-to-SpeechはStandard・WaveNetが月400万文字まで、Neural2・Chirp 3: HDが月100万文字までが無料使用量上限で、超過分は100万文字あたりStandard・WaveNetがUS$4、Neural2がUS$16、Chirp 3: HDがUS$30です。12か月の無料利用枠か、毎月の無料使用量上限かで選び分けます。",
+    "more": {
+      "checked": "2026年12月27日",
+      "lead": "Amazon PollyはAWSの音声合成サービスです。最初の音声リクエストから12か月間、標準音声は月500万文字、ニューラル音声は月100万文字まで無料利用枠で、超過分は100万文字あたり標準4.00 USD・ニューラル16.00 USDです。日本語（ja-JP）は標準・ニューラル音声が公式ドキュメントに案内されています（公式料金ページを2026年12月27日確認）。",
+      "diff": [
+        [
+          "google-cloud-text-to-speech",
+          "Google Cloud Text-to-SpeechはStandard・WaveNetが月0〜400万文字、Neural2・Chirp 3: HDが月0〜100万文字までが無料使用量上限で、超過分は100万文字あたりStandard・WaveNetがUS$4、Neural2がUS$16、Chirp 3: HDがUS$30です（当サイトのGoogle Cloud Text-to-Speechページ・2026-12-27確認）。Amazon Pollyの無料利用枠は最初の12か月までで、標準は月500万文字、ニューラルは月100万文字です。期限のない毎月の無料使用量上限か、12か月の無料利用枠かで選び分けます。"
+        ],
+        [
+          "cartesia",
+          "Cartesiaは音声合成・音声認識・音声エージェントのAPIで、Freeは月20,000クレジット、Proは$5/月（月100,000クレジット、商用利用ライセンス付き）です。音声合成Sonicは1文字1クレジットです（当サイトのCartesiaページ・2026-12-27確認）。Amazon Pollyは月額プランではなく文字数あたりの従量課金で、最初の12か月は標準音声が月500万文字まで無料利用枠です。月額クレジットか、文字単価の従量課金かで選び分けます。"
+        ]
+      ],
+      "fit": [
+        "AWSの中で音声合成を使いたい人（最初の12か月は標準音声が月500万文字まで無料利用枠です）",
+        "日本語のニューラル音声を文字単価で使いたい人（超過分は100万文字あたり16.00 USDです）",
+        "生成した音声をキャッシュして繰り返し再生したい人（追加料金なしと公式ページに案内されています）"
+      ],
+      "notFit": [
+        "12か月を過ぎても毎月の無料分で使い続けたい人（無料利用枠は最初の12か月までです）",
+        "日本語でジェネレーティブ音声やLong-Form音声を使いたい人（公式の音声一覧に日本語の音声がありません）",
+        "日本円で料金を固定したい人（米ドル表示で、日本円価格と税の扱いは未確認です）"
+      ],
+      "sources": [
+        "https://aws.amazon.com/jp/polly/pricing/",
+        "https://docs.aws.amazon.com/ja_jp/polly/latest/dg/available-voices.html"
+      ],
+      "faq": [
+        [
+          "Amazon Pollyは無料で使えますか？",
+          "最初の音声リクエストから12か月間、標準音声は月500万文字、ニューラル音声は月100万文字、Long-Form音声は月50万文字、ジェネレーティブ音声は月10万文字まで無料利用枠です（2026-12-27確認）。"
+        ],
+        [
+          "料金はいくらですか？",
+          "無料利用枠を超えた分は100万文字あたり標準音声4.00 USD、ニューラル音声16.00 USD、ジェネレーティブ音声30 USD、Long-Form音声100.00 USDです。音声またはSpeech Marksに変換した文字数で毎月課金されます（2026-12-27確認）。"
+        ],
+        [
+          "日本語で使えますか？",
+          "公式ドキュメントでは日本語（ja-JP）はMizuki・Takumi・Kazuha・Tomokoの4音声で、ニューラル音声はTakumi・Kazuha・Tomokoです。ジェネレーティブ・Long-Formの日本語音声は一覧にありません（2026-12-27確認）。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "google-cloud-text-to-speech",
+    "name": "Google Cloud Text-to-Speech",
+    "category": "音楽・音声",
+    "url": "https://cloud.google.com/text-to-speech/pricing",
+    "summary": "Google Cloud Text-to-Speechは、Google Cloudの音声合成APIです。公式料金ページでは、Standard・WaveNet音声は月0〜400万文字、Neural2・Polyglot・Chirp 3: HD・Studio音声は月0〜100万文字までが無料使用量上限です。超過分は100万文字あたりStandard・WaveNetがUS$4、Neural2・PolyglotがUS$16、Chirp 3: HDがUS$30、StudioがUS$160です。Chirp 3: HDは日本語（ja-JP）に対応と公式ドキュメントに案内されています。日本円価格と税の扱いは未確認です。",
+    "uses": [
+      "Standard・WaveNet音声の読み上げ（月0〜400万文字まで無料使用量上限、超過分は100万文字あたりUS$4）",
+      "Neural2・Chirp 3: HD音声の読み上げ（月0〜100万文字まで無料使用量上限、超過分は100万文字あたりNeural2がUS$16、Chirp 3: HDがUS$30。Chirp 3: HDは日本語ja-JPに対応）",
+      "Gemini-TTSの読み上げ（無料使用量上限は利用不可と表示され、テキスト入力トークンと音声出力トークンで課金されます。Gemini 3.8 Flash TTSは2026年12月31日まで入力100万トークン$0.50・出力100万トークン$9.00、2027年1月1日から$1.00・$18.00です）"
+    ],
+    "pricing": "無料枠（Standard・WaveNetは月400万文字まで／Neural2・Chirp 3: HD等は月100万文字まで）／従量課金（米ドル、毎月合成に送った文字数で課金。毎月の無料使用量上限はStandard・WaveNet音声が0〜400万文字、Neural2・Polyglot（プレビュー）・Chirp 3: HD・Studio音声が0〜100万文字です。Instant custom voiceとGemini-TTSは無料使用量上限が利用不可と表示されています。利用には課金の有効化が必要で、上限を超えた分は自動的に課金されると公式ページに案内されています。空白・改行を含み、SSMLタグもmarkタグを除いて文字数に数えます。超過分は100万文字あたりStandard・WaveNetがUS$4、Neural2・PolyglotがUS$16、Chirp 3: HDがUS$30、Instant custom voiceがUS$60、StudioがUS$160です）。Gemini-TTSはトークン課金で、Gemini 3.8 Flash TTS（プレビュー）は2026年12月31日まで入力100万テキストトークン$0.50・出力100万音声トークン$9.00、2027年1月1日から$1.00・$18.00、Gemini 3.8 Flash-Lite TTS（プレビュー）は同期間$0.50・$6.00から$1.00・$12.00、Gemini 2.5 Flash TTSは$0.50・$10.00、Gemini 3.1 Flash TTS（プレビュー）とGemini 2.5 Pro TTSは$1.00・$20.00です（音声トークンは1秒あたり25トークン）。なお公式の無料AIツール案内ページではWaveNetの無料分が月100万文字と表示され、料金ページの400万文字とは異なります。日本円価格と税の扱いは未確認です（公式料金ページを2026-12-27に確認）",
+    "japanese": "公式ドキュメントでは、Chirp 3: HD音声の対応言語に日本語（日本）ja-JPが含まれます。公式料金ページでは、WaveNet・Standard音声で日本語（ja-JP）の文字はUTF-8で複数バイトでも1文字として課金されると案内されています。Standard・WaveNet・Neural2の日本語音声の種類数は今回の公式ページ取得の範囲では確認できず未確認です。日本語の管理画面表示についても未確認です（2026-12-27確認）",
+    "added": "2026-12-27",
+    "checked": "2026-12-27",
+    "affiliate": null,
+    "cheapest": "Standard・WaveNetは月400万文字まで無料使用量上限／超過分は100万文字US$4、Chirp 3: HDはUS$30",
+    "fit": [
+      "毎月の無料使用量上限で音声合成APIを試したい人（Standard・WaveNetは月400万文字までです）",
+      "日本語のChirp 3: HD音声を使いたい人（月100万文字まで無料使用量上限、超過分は100万文字あたりUS$30です）",
+      "音声の種類ごとに単価を選んで見積もりたい人（超過分は100万文字あたりUS$4からUS$160までです）"
+    ],
+    "diff": "Google Cloud Text-to-SpeechはStandard・WaveNetが月400万文字まで、Neural2・Chirp 3: HDが月100万文字までが無料使用量上限で、超過分は100万文字あたりStandard・WaveNetがUS$4、Neural2がUS$16、Chirp 3: HDがUS$30です。Amazon Pollyは最初の12か月、標準音声が月500万文字・ニューラル音声が月100万文字まで無料利用枠で、超過分は100万文字あたり標準4.00 USD・ニューラル16.00 USDです。毎月の無料使用量上限か、12か月の無料利用枠かで選び分けます。",
+    "more": {
+      "checked": "2026年12月27日",
+      "lead": "Google Cloud Text-to-SpeechはGoogle Cloudの音声合成APIです。Standard・WaveNet音声は月0〜400万文字、Neural2・Chirp 3: HD音声は月0〜100万文字までが無料使用量上限で、超過分は100万文字あたりStandard・WaveNetがUS$4、Neural2がUS$16、Chirp 3: HDがUS$30です。Chirp 3: HDは日本語（ja-JP）に対応と公式ドキュメントに案内されています（公式料金ページを2026年12月27日確認）。",
+      "diff": [
+        [
+          "amazon-polly",
+          "Amazon Pollyは最初の音声リクエストから12か月、標準音声が月500万文字・ニューラル音声が月100万文字まで無料利用枠で、超過分は100万文字あたり標準4.00 USD・ニューラル16.00 USDです。日本語は標準・ニューラル音声が公式一覧にあります（当サイトのAmazon Pollyページ・2026-12-27確認）。Google Cloud Text-to-Speechは毎月の無料使用量上限があり、Chirp 3: HDが日本語（ja-JP）に対応します。12か月の無料利用枠か、毎月の無料使用量上限かで選び分けます。"
+        ],
+        [
+          "elevenlabs",
+          "ElevenLabsは話し声・ナレーション生成が中心で、Free $0（月10,000クレジット）、商用ライセンスはStarter $6/月からです（当サイトのElevenLabsページ・2026-12-26確認）。Google Cloud Text-to-Speechは月額プランではなく文字数あたりの従量課金で、Standard・WaveNetは月400万文字まで無料使用量上限です。月額クレジットか、文字単価の従量課金かで選び分けます。"
+        ]
+      ],
+      "fit": [
+        "毎月の無料使用量上限で音声合成APIを試したい人（Standard・WaveNetは月400万文字までです）",
+        "日本語のChirp 3: HD音声を使いたい人（月100万文字まで無料使用量上限です）",
+        "音声の種類ごとに単価を選んで見積もりたい人（超過分は100万文字あたりUS$4からです）"
+      ],
+      "notFit": [
+        "課金を有効化せずに使いたい人（利用には課金の有効化が必要で、上限超過分は自動的に課金されます）",
+        "Gemini-TTSやInstant custom voiceを無料使用量上限の範囲で使いたい人（無料使用量上限は利用不可と表示されています）",
+        "日本円で料金を固定したい人（米ドル表示で、日本円価格と税の扱いは未確認です）"
+      ],
+      "sources": [
+        "https://cloud.google.com/text-to-speech/pricing",
+        "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd",
+        "https://cloud.google.com/use-cases/free-ai-tools"
+      ],
+      "faq": [
+        [
+          "Google Cloud Text-to-Speechは無料で使えますか？",
+          "Standard・WaveNet音声は月0〜400万文字、Neural2・Polyglot・Chirp 3: HD・Studio音声は月0〜100万文字までが無料使用量上限です。利用には課金の有効化が必要で、上限を超えた分は自動的に課金されます。公式の無料AIツール案内ページではWaveNetの無料分が月100万文字と表示され、料金ページとは異なります（2026-12-27確認）。"
+        ],
+        [
+          "料金はいくらですか？",
+          "超過分は100万文字あたりStandard・WaveNetがUS$4、Neural2・PolyglotがUS$16、Chirp 3: HDがUS$30、Instant custom voiceがUS$60、StudioがUS$160です。Gemini-TTSはトークン課金で、Gemini 3.8 Flash TTSは2027年1月1日から入力100万トークン$1.00・出力100万トークン$18.00になります（2026-12-27確認）。"
+        ],
+        [
+          "日本語で使えますか？",
+          "公式ドキュメントではChirp 3: HD音声の対応言語に日本語（日本）ja-JPが含まれます。料金ページではWaveNet・Standard音声の日本語文字は1文字として課金されると案内されています（2026-12-27確認）。"
+        ]
+      ]
+    }
   }
 ]
