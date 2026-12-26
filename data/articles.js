@@ -507,7 +507,9 @@ module.exports = [
       "plaud",
       "notta",
       "automemo",
-      "notta-brain"
+      "notta-brain",
+      "fathom",
+      "fireflies"
     ],
     "title": "AI議事録ツール7つ比較｜無料枠と料金",
     "desc": "AI議事録ツールtl;dv・Notta・NotebookLM・Fathom・Fireflies・WITH TEAM AI文字起こし・Plaudの無料枠・日本語・Zoom/Meet/Teams対応・データの学習利用を公式ページで確認して1つの表にまとめました（Fathom・Firefliesの料金・無料枠は2026年12月26日に再確認、そのほかは2026年10月29日確認）。",
@@ -521,7 +523,8 @@ module.exports = [
       "rimo",
       "withteam-ai-mojiokoshi",
       "tldv",
-      "plaud"
+      "plaud",
+      "otter-ai"
     ],
     "title": "文字起こしAI比較｜Notta・Rimo Voice・Otter・tl;dvの料金",
     "updated": "2026-12-26",
