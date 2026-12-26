@@ -1628,14 +1628,14 @@
       "エージェント開発",
       "自前環境でのモデル運用"
     ],
-    "pricing": "未確認（重みは公開、API利用は各事業者の料金）",
-    "japanese": "日本語対応は未確認です。",
+    "pricing": "重みをダウンロードして自前環境で利用、またはホスト事業者のAPIで利用（Meta公式のAPI料金は未確認。API料金は各事業者による）",
+    "japanese": "日本語対応は未確認です（公式ドキュメントは100以上の言語のデータで学習したと記載していますが、日本語の明記は確認できていません）。",
     "added": "2026-10-16",
-    "checked": "2026-11-18",
+    "checked": "2026-12-26",
     "affiliate": null,
     "cheapest": "未確認",
     "more": {
-      "checked": "2026年11月18日",
+      "checked": "2026年12月26日",
       "diff": [
         [
           "chatgpt",
@@ -1644,7 +1644,7 @@
       ],
       "fit": [
         "モデルを自前の環境に置いて使いたい開発者（重みが公開され、Hugging Faceなどからダウンロードできる。コーディングや長い手順の作業向けで、文脈は100万トークン）",
-        "ダウンロードせずにAPIで使いたい人（Baseten、Fireworks AI、Groq、OpenRouter、Together AIなど複数の事業者から提供されている。料金は各事業者による）"
+        "ダウンロードせずにAPIで使いたい人（Baseten、Fireworks AI、Groq、Modal、Nebius、Together AIなどのホスト事業者や、OpenRouter経由でも提供されている。料金は各事業者による）"
       ],
       "notFit": [
         "ブラウザやアプリでそのまま使えるチャットAIを探している人（これは重みをダウンロードして動かす開発者向けのモデルで、一般向けのチャットサービスではない）",
@@ -1653,16 +1653,17 @@
       ],
       "sources": [
         "https://research.meta.ai/blog/muse-spark-open",
-        "https://huggingface.co/collections/meta-models/muse-spark-open"
+        "https://huggingface.co/collections/meta-models/muse-spark-open",
+        "https://dev.meta.ai/docs/muse-spark-open.md"
       ],
       "faq": [
         [
           "Muse Spark Openの始め方は？",
-          "重みが公開されている開発者向けのモデルで、Hugging Faceの公式コレクションから重みをダウンロードして自前環境で動かします。ダウンロードせずに使う場合は、Baseten、Fireworks AI、Groq、OpenRouter、Together AIなど、対応するAPI事業者経由でも利用できます（公式ブログ・公式コレクションを2026-11-14に確認）。"
+          "重みが公開されている開発者向けのモデルで、MetaやHugging Faceから重みをダウンロードして自前環境で動かします。ダウンロードせずに使う場合は、Baseten、Fireworks AI、Groq、Modal、Nebius、Together AIなどのホスト事業者やOpenRouter経由でも利用できます（Meta公式ドキュメントを2026-12-26に確認）。"
         ],
         [
           "料金はかかりますか？",
-          "重み自体は公開されており、ダウンロードして使うことができます。API事業者経由で利用する場合は、各事業者の料金がかかります（公式ブログを2026-11-14に確認）。"
+          "重みをダウンロードして自前環境で動かす方法と、ホスト事業者のAPIで使う方法が公式ドキュメントに案内されています。Meta公式のAPI料金は確認できておらず、API事業者経由で利用する場合は各事業者の料金がかかります（Meta公式ドキュメントを2026-12-26に確認）。"
         ],
         [
           "手元のPCで動かせますか？",
