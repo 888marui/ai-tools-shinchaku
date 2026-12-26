@@ -129,6 +129,28 @@ for(const f of files){const h=rd(f);const rel=path.relative('dist',f);let ad=0,a
  if(fs.existsSync('tools/budoux/NOTICE')&&!/Copyright 2021 Google LLC/.test(fs.readFileSync('tools/budoux/NOTICE','utf8')))err('tools/budoux/NOTICE','Google LLC の著作権表示がない');
  // 公開物にはモデルを含めない（ビルド時だけに使う）
  if(walk('dist').some(f=>/budoux/i.test(f)))err('dist','BudouX のファイルが公開物に入っている');}
+
+// 13) 件数の単一データ源・llms・sitemap（2026-12-27 UIバッチA）：無料一覧の冒頭・FAQ・llms・トップで件数が食い違わないこと。
+//     llms はカテゴリ見出し分割・1件1行（160字超の行なし）。sitemap の lastmod は実日付形式で、未来日・ビルド日一律になっていないこと
+{const free=fs.existsSync('dist/articles/muryou-ai-tool-ichiran/index.html')?rd('dist/articles/muryou-ai-tool-ichiran/index.html'):'';
+ const head=free.split(/更新履歴/)[0]+(free.match(/<h2>よくある質問<\/h2>[\s\S]*?(?=<h2>|$)/)||[''])[0]; // FAQは更新履歴より後に出るため別に足す
+ const grab=(re,x)=>{const m=x.match(re);return m?m[1]:null};
+ const total=grab(/掲載(\d+)件/,head),freeN=grab(/無料判定は(\d+)件/,head),ex=grab(/(\d+)件（抜粋）/,head);
+ if(!total||!freeN||!ex)err('articles/muryou-ai-tool-ichiran/','件数（掲載・無料判定・抜粋）が冒頭にない');
+ for(const m of head.matchAll(/掲載(\d+)件|全(\d+)件中/g))if((m[1]||m[2])!==total)err('articles/muryou-ai-tool-ichiran/','掲載件数が冒頭・FAQで食い違う: '+m[0]);
+ for(const m of head.matchAll(/無料判定は(\d+)件/g))if(m[1]!==freeN)err('articles/muryou-ai-tool-ichiran/','無料判定件数が冒頭・FAQで食い違う: '+m[0]);
+ const ll=fs.existsSync('dist/llms.txt')?fs.readFileSync('dist/llms.txt','utf8'):'';
+ if(!ll)err('dist','llms.txt がない');
+ else{if(grab(/掲載 (\d+) 件/,ll)!==total||grab(/無料判定 (\d+) 件/,ll)!==freeN)err('dist/llms.txt','件数が無料一覧と食い違う');
+  if((ll.match(/^## ツール：/gm)||[]).length<5)err('dist/llms.txt','カテゴリ見出しで分割されていない');
+  for(const line of ll.split('\n'))if(line.startsWith('- [')&&line.length>160)err('dist/llms.txt','1件1行に圧縮されていない行: '+line.slice(0,60));}
+ const top=rd('dist/index.html');
+ if(grab(/無料判定 (\d+) 件/,top)!==freeN)err('index.html','トップの無料判定件数が無料一覧と食い違う');
+ if(top.indexOf('<h2>何をしたいですか')>top.indexOf('<h2>新着AIツール'))err('index.html','用途別入口が新着より後にある');
+ const sm=fs.readFileSync('dist/sitemap.xml','utf8');
+ const dates=[...sm.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map(m=>m[1]);
+ for(const d of dates)if(!/^\d{4}-\d{2}-\d{2}$/.test(d))err('dist/sitemap.xml','lastmod が日付形式ではない: '+d);
+ if(new Set(dates).size<5)err('dist/sitemap.xml','lastmod が一律の日付になっている（実日付ではない疑い）');}
 console.log(`checked ${files.length} html, ${links} internal links, ${ld} JSON-LD blocks`);
 if(errs.length){console.error(errs.slice(0,50).join('\n'));console.error(errs.length+' errors');process.exit(1)}
 console.log('OK');
