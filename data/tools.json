@@ -149,10 +149,10 @@
       "文章作成",
       "アイデア出し"
     ],
-    "pricing": "無料版あり／Copilot付きの個人向けMicrosoft 365：Personal ¥2,130・Family ¥2,740・Premium ¥3,200（いずれも月額、Premiumは年額¥32,000もあり）・Pro ¥16,000（月額請求のみ）（公式ページ 2026/10/17確認）",
+    "pricing": "無料版あり／Copilot付きの個人向けMicrosoft 365：Personal ¥2,130・Family ¥2,740・Premium ¥3,200（いずれも月額、Premiumは年額¥32,000もあり）・Pro ¥16,000（月額請求のみ）。Family・Premium・Proは1〜6人用ですが、AI機能はサブスクリプション所有者のみ利用できます（Microsoft公式ページ 2026/12/26確認）",
     "japanese": "日本語の公式ページがあり、日本円で表示されます。",
     "added": "2026-10-16",
-    "checked": "2026-10-17",
+    "checked": "2026-12-26",
     "affiliate": null,
     "cheapest": "Microsoft 365 Personal ¥2,130/月",
     "more": {
