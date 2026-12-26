@@ -11135,5 +11135,140 @@
         ]
       ]
     }
+  },
+  {
+    "slug": "ibm-watson-text-to-speech",
+    "name": "IBM Watson Text to Speech",
+    "category": "音楽・音声",
+    "url": "https://www.ibm.com/jp-ja/products/text-to-speech",
+    "summary": "IBM Watson Text to Speech（IBM Text to Speech）は、IBMの音声合成APIです。公式製品ページではLiteが月10,000文字まで無料、Standardは1,000文字あたり0.02米ドルからで文字数無制限です。Premiumは価格問い合わせで、カスタムのニューラル音声と99.9%の可用性保証が含まれます。公式ドキュメントでは日本語はEnhanced neural voicesの対象で、ja-JP_EmiV3Voiceが案内されています。日本円価格と税の扱いは未確認です。",
+    "uses": [
+      "Liteの音声合成（月10,000文字まで無料。カスタマイズ機能は有料プランへのアップグレードで使えます。Liteのサービスは30日間使わないと削除されます）",
+      "Standardの音声合成（1,000文字あたり0.02米ドルから、文字数無制限。SSMLで発音・音量・ピッチ・速度などを調整できます）",
+      "Premiumのカスタム音声（1時間ほどの録音からブランド向けのニューラル音声を作成できます。価格は問い合わせです）"
+    ],
+    "pricing": "無料枠（Lite：月10,000文字まで無料で使えます。カスタマイズ機能は有料プランで使えるようになり、Liteで作成したサービスは30日間使わないと削除されます）／従量課金（Standard：1,000文字あたり0.02米ドルからで、文字数は無制限です。公式製品ページの表示は「から」の最低表示のため、国・地域ごとの実際の単価はIBM Cloudカタログで確認が必要です）。Premiumは価格問い合わせで、カスタムのニューラル音声と99.9%の可用性・稼働時間保証が含まれます。Deploy Anywhereも価格問い合わせで、月間文字数無制限・35のニューラル音声・16の言語と方言と公式製品ページに案内されています。日本円価格と税の扱いは未確認です（公式製品ページとIBM Cloudカタログを2026-12-27に確認）",
+    "japanese": "公式ドキュメントでは、日本語はEnhanced neural voicesの対象で、ja-JP_EmiV3Voice（女性）がGAとして案内されています。Natural voicesとExpressive neural voicesの日本語音声は一覧にありません。日本語の管理画面表示については未確認です（2026-12-27確認）",
+    "added": "2026-12-27",
+    "checked": "2026-12-27",
+    "affiliate": null,
+    "cheapest": "月10,000文字無料（Lite）／Standard 1,000文字0.02米ドルから",
+    "fit": [
+      "毎月10,000文字の無料分で音声合成を試したい人（Liteです）",
+      "SSMLで発音や速度を細かく調整したい人（Standard以上でカスタマイズが使えます）",
+      "IBM Cloudの基盤で音声合成を使いたい人（Lite・Standard・Premiumの各プランがあります）"
+    ],
+    "diff": "IBM Watson Text to SpeechはLiteが月10,000文字まで無料、Standardが1,000文字あたり0.02米ドルからです。Google Cloud Text-to-SpeechはStandard・WaveNetが月400万文字まで無料使用量上限で、超過分は100万文字あたりUS$4です。無料分の大きさか、IBM Cloud基盤とSSMLのカスタマイズかで選び分けます。",
+    "more": {
+      "checked": "2026年12月27日",
+      "lead": "IBM Watson Text to Speech（IBM Text to Speech）はIBMの音声合成APIです。Liteは月10,000文字まで無料、Standardは1,000文字あたり0.02米ドルからで文字数無制限です。日本語はEnhanced neural voicesのja-JP_EmiV3Voiceが公式ドキュメントに案内されています（公式製品ページと公式ドキュメントを2026年12月27日確認）。",
+      "diff": [
+        [
+          "google-cloud-text-to-speech",
+          "Google Cloud Text-to-SpeechはStandard・WaveNetが月400万文字まで、Neural2・Chirp 3: HDが月100万文字まで無料使用量上限で、超過分は100万文字あたりStandard・WaveNetがUS$4、Chirp 3: HDがUS$30です（当サイトのGoogle Cloud Text-to-Speechページ・2026-12-27確認）。IBM Watson Text to Speechの無料分はLiteの月10,000文字です。無料分の大きさか、IBM Cloud基盤かで選び分けます。"
+        ],
+        [
+          "amazon-polly",
+          "Amazon Pollyは最初の12か月、標準音声が月500万文字・ニューラル音声が月100万文字まで無料利用枠で、超過分は100万文字あたり標準4.00 USD・ニューラル16.00 USDです（当サイトのAmazon Pollyページ・2026-12-27確認）。IBM Watson Text to SpeechはLiteが毎月10,000文字まで無料で、Standardは1,000文字あたり0.02米ドルからです。12か月の大きな無料利用枠か、期限のない毎月の無料分かで選び分けます。"
+        ]
+      ],
+      "fit": [
+        "毎月10,000文字まで無料で試したい人（Liteです）",
+        "SSMLと発音辞書で読み方を調整したい人（カスタマイズは有料プランです）",
+        "ブランド向けのカスタム音声を作りたい人（Premiumで、価格は問い合わせです）"
+      ],
+      "notFit": [
+        "大量の文字数を無料で合成したい人（Liteは月10,000文字までで、Google Cloud Text-to-SpeechやAmazon Pollyの無料分の方が大きくなります）",
+        "無料のLiteでカスタマイズを使いたい人（カスタマイズは有料プランへのアップグレードで使えます）",
+        "日本円の単価を確定してから選びたい人（日本円価格は未確認で、Standardの表示は1,000文字あたり0.02米ドルからの最低表示です）"
+      ],
+      "sources": [
+        "https://www.ibm.com/jp-ja/products/text-to-speech",
+        "https://cloud.ibm.com/catalog/services/Text-to-Speech",
+        "https://cloud.ibm.com/docs/text-to-speech?topic=text-to-speech-voices"
+      ],
+      "faq": [
+        [
+          "IBM Watson Text to Speechは無料で使えますか？",
+          "Liteプランは月10,000文字まで無料です。カスタマイズ機能は有料プランで使えるようになり、Liteのサービスは30日間使わないと削除されます（2026-12-27確認）。"
+        ],
+        [
+          "料金はいくらですか？",
+          "Standardは1,000文字あたり0.02米ドルからで文字数無制限です。公式製品ページの表示は最低表示のため、国・地域ごとの実際の単価はIBM Cloudカタログで確認してください。PremiumとDeploy Anywhereは価格問い合わせです。日本円価格と税の扱いは未確認です（2026-12-27確認）。"
+        ],
+        [
+          "日本語で使えますか？",
+          "公式ドキュメントでは日本語はEnhanced neural voicesの対象で、ja-JP_EmiV3Voice（女性）がGAとして案内されています。Natural voicesとExpressive neural voicesの日本語音声は一覧にありません（2026-12-27確認）。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "openai-text-to-speech",
+    "name": "OpenAI音声合成API（Speech API）",
+    "category": "音楽・音声",
+    "url": "https://developers.openai.com/api/docs/guides/text-to-speech",
+    "summary": "OpenAI音声合成API（Speech API）は、OpenAIのテキスト読み上げAPIです。ただし公式ガイドでは、tts-1・tts-1-hd・gpt-4o-mini-ttsの全モデルが非推奨で2027年1月6日に終了予定と明記され、新規の組み込みにはRealtime APIのgpt-realtime-2.1-miniへの移行が案内されています。既存の組み込み向けの料金は、公式モデルページでtts-1が100万文字あたり$15.00、tts-1-hdが$30.00、gpt-4o-mini-ttsが入力100万テキストトークン$0.60・出力100万音声トークン$12.00です。無料プランはありません。日本円価格と税の扱いは未確認です。",
+    "uses": [
+      "既存のSpeech API組み込みの音声合成（tts-1・tts-1-hd・gpt-4o-mini-tts。いずれも非推奨で2027年1月6日に終了予定です）",
+      "プロンプトによる話し方の制御（gpt-4o-mini-ttsではinstructionsで口調・感情・速度などを指定できます。tts-1とtts-1-hdでは使えません）",
+      "新規の組み込みはRealtime APIへ（公式ガイドではgpt-realtime-2.1-miniへの移行が案内されています。/v1/audio/speechでは使えず、生成音声が入力文を一字一句読むとは限らないと公式に注意されています）"
+    ],
+    "pricing": "従量課金（米ドル。公式モデルページではtts-1が100万文字あたり$15.00、tts-1-hdが100万文字あたり$30.00、gpt-4o-mini-ttsが入力100万テキストトークン$0.60・出力100万音声トークン$12.00です）。無料プランはありません（gpt-4o-mini-ttsの公式モデルページのレート制限表ではFreeティアがNot supportedと表示されています）。tts-1・tts-1-hd・gpt-4o-mini-ttsはすべて非推奨で2027年1月6日に終了予定のため、新規の組み込みには使わないでください。移行先として案内されているgpt-realtime-2.1-miniは公式料金ページで音声入力100万トークン$10.00・音声出力100万トークン$20.00、テキスト入力100万トークン$0.60・テキスト出力100万トークン$2.40です。日本円価格と税の扱いは未確認です（公式ガイド・公式モデルページ・公式料金ページを2026-12-27に確認）",
+    "japanese": "公式ガイドでは、TTSモデルはWhisperの対応言語に概ね従い、日本語を含む言語の入力テキストで音声を生成できると案内されています。ただし内蔵の13音声は英語向けに最適化されていると明記されています。日本語の管理画面表示については未確認です（2026-12-27確認）",
+    "added": "2026-12-27",
+    "checked": "2026-12-27",
+    "affiliate": null,
+    "cheapest": "tts-1 100万文字$15.00（2027年1月6日終了予定・新規組み込み不可）",
+    "fit": [
+      "既存のSpeech API組み込みの料金と終了日を確認したい人（全モデル2027年1月6日終了予定です）",
+      "移行先のgpt-realtime-2.1-miniの単価を確認したい人（音声出力100万トークン$20.00です）"
+    ],
+    "diff": "OpenAI音声合成APIはtts-1が100万文字あたり$15.00ですが、全モデルが非推奨で2027年1月6日に終了予定です。IBM Watson Text to SpeechはLiteが月10,000文字まで無料、Standardが1,000文字あたり0.02米ドルからです。新規に組み込む場合は、終了予定のSpeech APIではなく、継続提供される音声合成APIから選びます。",
+    "more": {
+      "checked": "2026年12月27日",
+      "lead": "OpenAI音声合成API（Speech API）はOpenAIのテキスト読み上げAPIですが、公式ガイドではtts-1・tts-1-hd・gpt-4o-mini-ttsの全モデルが非推奨で2027年1月6日に終了予定と明記されています。新規の組み込みにはRealtime APIのgpt-realtime-2.1-miniへの移行が案内されています。既存向けの料金はtts-1が100万文字あたり$15.00、tts-1-hdが$30.00、gpt-4o-mini-ttsが入力100万テキストトークン$0.60・出力100万音声トークン$12.00です（公式ガイドと公式モデルページを2026年12月27日確認）。",
+      "diff": [
+        [
+          "ibm-watson-text-to-speech",
+          "IBM Watson Text to SpeechはLiteが月10,000文字まで無料、Standardが1,000文字あたり0.02米ドルからです（当サイトのIBM Watson Text to Speechページ・2026-12-27確認）。OpenAI音声合成APIは全モデルが2027年1月6日に終了予定のため、新規の組み込み先にはなりません。継続提供されるAPIかどうかで選び分けます。"
+        ],
+        [
+          "google-cloud-text-to-speech",
+          "Google Cloud Text-to-SpeechはStandard・WaveNetが月400万文字まで無料使用量上限で、超過分は100万文字あたりUS$4、Chirp 3: HDはUS$30です（当サイトのGoogle Cloud Text-to-Speechページ・2026-12-27確認）。OpenAI音声合成APIのtts-1は100万文字あたり$15.00ですが2027年1月6日に終了予定です。新規の組み込みはGoogle Cloud Text-to-Speechなど継続提供されるAPIから選びます。"
+        ]
+      ],
+      "fit": [
+        "既存のSpeech API組み込みの移行期限を確認したい人（2027年1月6日終了予定です）",
+        "移行先gpt-realtime-2.1-miniの単価を確認したい人（音声出力100万トークン$20.00です）"
+      ],
+      "notFit": [
+        "新規に音声合成APIを組み込みたい人（全モデルが非推奨で2027年1月6日に終了予定、公式ガイドでも新規はRealtime APIへの移行が案内されています）",
+        "入力文を一字一句そのまま読ませたい人（移行先のgpt-realtime-2.1-miniは生成音声が入力文と一字一句一致するとは限らないと公式に注意されています）",
+        "無料で試してから選びたい人（無料プランはありません）"
+      ],
+      "sources": [
+        "https://developers.openai.com/api/docs/guides/text-to-speech",
+        "https://developers.openai.com/api/docs/models/tts-1",
+        "https://developers.openai.com/api/docs/models/tts-1-hd",
+        "https://platform.openai.com/docs/models/gpt-4o-mini-tts",
+        "https://developers.openai.com/api/docs/deprecations",
+        "https://developers.openai.com/api/docs/pricing"
+      ],
+      "faq": [
+        [
+          "OpenAI音声合成APIは今から使えますか？",
+          "新規の組み込みには使わないでください。公式ガイドではtts-1・tts-1-hd・gpt-4o-mini-ttsの全モデルが非推奨で2027年1月6日に終了予定と明記され、新規はRealtime APIのgpt-realtime-2.1-miniへの移行が案内されています（2026-12-27確認）。"
+        ],
+        [
+          "料金はいくらですか？",
+          "既存の組み込み向けに、tts-1が100万文字あたり$15.00、tts-1-hdが$30.00、gpt-4o-mini-ttsが入力100万テキストトークン$0.60・出力100万音声トークン$12.00です。無料プランはありません。日本円価格と税の扱いは未確認です（2026-12-27確認）。"
+        ],
+        [
+          "日本語で使えますか？",
+          "公式ガイドでは日本語を含む言語の入力テキストで音声を生成できると案内されていますが、内蔵の13音声は英語向けに最適化されていると明記されています（2026-12-27確認）。"
+        ]
+      ]
+    }
   }
 ]
