@@ -212,7 +212,7 @@ const TSO={
  muse:['Muse（ミューズ）とは｜無料枠・料金・使い方','Muse AI（muse.ai）はMetaのパーソナルAIエージェント「Muse（ミューズ）」。2026年10月23日に日本で提供開始。無料 0円（週ごとのトークン枠あり）。調べものや予約、下書きを任せられます。'], // 2026-11-09：キーワードプランナーで「Muse AI」が月1000〜1万・3か月+9,900%のため、検索語の言い回しに寄せた
  okamai:['OKamAI（オカマイ）とは｜料金・60日間無料','OKamAI（オカマイ）は、URLや資料を読み込ませて案内・問い合わせに答えるAIチャットボットを作るサービス。無料お試しは60日間・50会話、有料はエントリー月¥8,000〜（税抜）。向く人・向かない人も整理。'],
  'value-ai-writer':['Value AI Writerとは｜無料は月1記事・有料840円〜','Value AI Writer byGMOの概要と料金（2026年12月26日に公式料金表で確認し、金額に変更なし）。フリーは月1記事、有料はエントリー840円/月（税込）から。'],
- capcut:['CapCutは無料で使える？無料版とPro ¥2,700/月の料金・違い','CapCutは無料版（¥0）で動画編集を始められます。Proは月払い¥2,700・年払い¥21,800、Ultraは月払い¥12,600（2026-12-26公式確認、税込・税別は公式表示で確認できず）。無料版と有料版の違いを料金表で比べられます。']}; // 2026-12-28：検索意図「capcut 無料」に寄せ、無料で使えるかを先に出す（GSCページ行の数値は未検証のため書かない）。金額はtools.json pricing（2026-12-26公式確認）と一致
+ capcut:['CapCutは無料で使える？無料版とPro ¥2,700/月の料金・違い','CapCutは無料版（¥0）で動画編集を始められます。Proは月払い¥2,700・年払い¥21,800、Ultraは月払い¥12,600（2026-12-26公式確認、税込・税別は公式表示で確認できず）。無料版と有料版の違いを比べられます。']}; // 2026-12-28：検索意図「capcut 無料」に寄せ、無料で使えるかを先に出す（GSCページ行の数値は未検証のため書かない）。金額はtools.json pricing（2026-12-26公式確認）と一致
 const toolTitle=t=>{if(isGadget(t))return withSite(fit(`${shortName(t)}の価格・仕様｜${t.gadget.priceShort}`,`${shortName(t)}の価格・仕様`)||shortName(t));if(TSO[t.slug])return withSite(TSO[t.slug][0]);const N=[t.name,shortName(t)],lim=freeLimit(t),p=priceShort(t),ch=okv(t.cheapest)?String(t.cheapest).trim():'',f=isFree(t);
  const C=[n=>f&&lim&&p&&`${n}の料金｜無料は${lim}・有料${p}`,n=>f&&p&&`${n}の料金｜無料プランあり・有料${p}`,n=>f&&lim&&`${n}の料金と無料枠｜無料は${lim}`,n=>f&&`${n}の料金と無料枠｜無料プランあり`,n=>!f&&p&&`${n}の料金｜有料プランは${p}`,n=>!f&&ch&&`${n}の料金｜有料プランは${ch}`,n=>`${n}とは？料金・無料枠・使い方`];
  return withSite(fit(...C.flatMap(c=>N.map(c)))||`${shortName(t)}の料金と無料枠`)};
